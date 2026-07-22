@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "deanza_degrees_and_certificates_by_major_2019_20_to_2023_24",
+  "title": "De Anza College Degrees and Certificates by Major",
+  "source": {
+    "file_name": "DA_Major.pdf",
+    "source_url": "https://www.deanza.edu/ir/research/documents/DA_Major.pdf",
+    "source_type": "PDF report",
+    "report_date": "2024-10-23",
+    "reporting_years": [
+      "2019-20",
+      "2020-21",
+      "2021-22",
+      "2022-23",
+      "2023-24"
+    ]
+  },
+  "measure": "Awards",
+  "critical_warning": "This report counts degrees and certificates awarded, not currently enrolled students or declared majors. A student may receive more than one award. Do not use it to answer how many students are in each major.",
+  "award_group_totals": [
+    {
+      "award_group": "Associate in Arts",
+      "2019-20": 947,
+      "2020-21": 1057,
+      "2021-22": 926,
+      "2022-23": 798,
+      "2023-24": 675
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "2019-20": 356,
+      "2020-21": 511,
+      "2021-22": 459,
+      "2022-23": 476,
+      "2023-24": 477
+    },
+    {
+      "award_group": "Associate in Science",
+      "2019-20": 114,
+      "2020-21": 131,
+      "2021-22": 138,
+      "2022-23": 106,
+      "2023-24": 120
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "2019-20": 514,
+      "2020-21": 689,
+      "2021-22": 702,
+      "2022-23": 612,
+      "2023-24": 695
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "2019-20": 719,
+      "2020-21": 953,
+      "2021-22": 1029,
+      "2022-23": 919,
+      "2023-24": 813
+    },
+    {
+      "award_group": "Noncredit Certificate",
+      "2019-20": 0,
+      "2020-21": 0,
+      "2021-22": 43,
+      "2022-23": 135,
+      "2023-24": 204
+    }
+  ],
+  "overall_awards": {
+    "2019-20": 2650,
+    "2020-21": 3341,
+    "2021-22": 3297,
+    "2022-23": 3046,
+    "2023-24": 2984
+  },
+  "selected_high_volume_program_awards_2023_24": [
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2BA2",
+      "program": "Business Administration for Transfer 2.0",
+      "awards": 303
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2SME",
+      "program": "Liberal Arts - Science, Math and Engineering",
+      "awards": 192
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "program_code": "2PYT",
+      "program": "Psychology for Transfer",
+      "awards": 179
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2ITC",
+      "program": "Transfer Studies - IGETC/CSU",
+      "awards": 153
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2CST",
+      "program": "Computer Science for Transfer",
+      "awards": 144
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2SBS",
+      "program": "Liberal Arts - Social and Behavioral Sciences",
+      "awards": 101
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2MTH",
+      "program": "Mathematics for Transfer",
+      "awards": 101
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2BCI",
+      "program": "Liberal Arts - Business and CIS Emphasis",
+      "awards": 81
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2ITU",
+      "program": "Transfer Studies - IGETC/UC",
+      "awards": 80
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "program_code": "2EOT",
+      "program": "Economics for Transfer",
+      "awards": 74
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2GST",
+      "program": "Automotive General Service Technician",
+      "awards": 59
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2ALE",
+      "program": "Liberal Arts - Arts and Letters",
+      "awards": 57
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "program_code": "2SCT",
+      "program": "Sociology for Transfer",
+      "awards": 44
+    },
+    {
+      "award_group": "Associate in Science",
+      "program_code": "2NUR",
+      "program": "Registered Nurse",
+      "awards": 39
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2BUS",
+      "program": "Business Administration",
+      "awards": 38
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "program_code": "2KIN",
+      "program": "Kinesiology for Transfer",
+      "awards": 37
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "program_code": "2PST",
+      "program": "Political Science for Transfer",
+      "awards": 35
+    },
+    {
+      "award_group": "Associate in Arts-Transfer",
+      "program_code": "2CMS",
+      "program": "Communication Studies for Transfer",
+      "awards": 32
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2BIT",
+      "program": "Biology for Transfer",
+      "awards": 32
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2AJT",
+      "program": "Administration of Justice for Transfer",
+      "awards": 30
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2ECT",
+      "program": "Early Childhood Education for Transfer",
+      "awards": 29
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2LDR",
+      "program": "Leadership and Social Change",
+      "awards": 27
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2ACG",
+      "program": "Accounting",
+      "awards": 25
+    },
+    {
+      "award_group": "Associate in Science-Transfer",
+      "program_code": "2FET",
+      "program": "Film, Television and Electronic Media for Transfer",
+      "awards": 25
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2PYN",
+      "program": "Programming in Python",
+      "awards": 24
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2PHB",
+      "program": "Phlebotomy Technician I",
+      "awards": 22
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2CNM",
+      "program": "CNC Machinist",
+      "awards": 22
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2PAR",
+      "program": "Paralegal Studies",
+      "awards": 21
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2CMM",
+      "program": "Communication Studies",
+      "awards": 21
+    },
+    {
+      "award_group": "Associate in Arts",
+      "program_code": "2GD1",
+      "program": "Graphic Design",
+      "awards": 20
+    },
+    {
+      "award_group": "Associate in Science",
+      "program_code": "2BIO",
+      "program": "Biological Sciences",
+      "awards": 19
+    },
+    {
+      "award_group": "Credit Certificate-Transcriptable",
+      "program_code": "2BU1",
+      "program": "Business Administration",
+      "awards": 19
+    }
+  ],
+  "program_family_notes": [
+    {
+      "family": "Business Administration for Transfer",
+      "2023_24_awards_combined": 334,
+      "components": [
+        {
+          "program_code": "2BA2",
+          "awards": 303
+        },
+        {
+          "program_code": "2BAT",
+          "awards": 31
+        }
+      ],
+      "note": "The report contains both the newer 2.0 program code and an older transfer program code. Combine only when the school confirms they represent the same pathway family for planning purposes."
+    }
+  ],
+  "useful_for_project": [
+    "Use award volume as a lagging indicator of which pathways produce many completers and therefore deserve schedule-feasibility testing.",
+    "Prioritize high-volume and highly sequenced pathways such as Business Administration transfer, Computer Science transfer, Mathematics transfer, Biology, Nursing and Accounting.",
+    "Use five-year award trends to identify growing, declining or code-transitioning programs that need validation before schedule changes.",
+    "Use award group and program code fields to connect program maps with the schedule and to avoid merging distinct credentials incorrectly.",
+    "Use transfer-study and liberal-arts awards as evidence that cross-department general-education conflicts can affect many students."
+  ],
+  "not_supported_by_this_report": [
+    "Current number of students in each major",
+    "Number of STEM majors",
+    "Number of humanities majors",
+    "Current course demand",
+    "Preferred days, times or modalities",
+    "Whether students can complete a program map without time conflicts"
+  ],
+  "recommended_companion_dataset": {
+    "name": "Primary Majors of Enrolled Students, 2024-25",
+    "purpose": "Provides current declared-major headcount needed to weight scheduling conflicts by the number of affected students.",
+    "preferred_format": "Excel or CSV"
+  }
+}

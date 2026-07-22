@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "deanza_board_study_session_june_2026_project_context",
+  "title": "Board Study Session June 2026 - De Anza Project Context",
+  "source": {
+    "file_name": "BoardStudySessionJune2026_DeAnzaBreakout.pptx",
+    "source_url": "https://www.deanza.edu/ir/research/documents/BoardStudySessionJune2026_DeAnzaBreakout.pptx",
+    "official_context_url": "https://research.fhda.edu/5_research.html",
+    "source_type": "PowerPoint presentation",
+    "reporting_context": "De Anza breakout material associated with the Foothill-De Anza Board of Trustees June 2026 study session"
+  },
+  "extraction": {
+    "status": "partial_metadata_only",
+    "note": "The official district page confirms that a districtwide data overview was shared at the June 2026 Board study session. Slide-level values from the PPTX could not be reliably extracted in the current environment, so this file does not invent numerical data.",
+    "numeric_records_included": false
+  },
+  "useful_information_for_student_centered_scheduling": [
+    {
+      "category": "latest_institutional_trends",
+      "use": "Use the deck's most recent enrollment and student-success trends to explain why schedule planning matters now and to establish an institutional baseline."
+    },
+    {
+      "category": "strategic_priorities",
+      "use": "Identify the outcomes the Board and executive leadership are prioritizing, such as enrollment, completion, transfer, equity and fiscal sustainability."
+    },
+    {
+      "category": "population_segments",
+      "use": "Look for disaggregations by college, residency, age, ethnicity, educational goal, modality and student type to determine which groups the scheduling tool should serve and protect."
+    },
+    {
+      "category": "longitudinal_trends",
+      "use": "Use multi-year trends to avoid designing the schedule around a single quarter that may be unusual."
+    },
+    {
+      "category": "completion_and_transfer",
+      "use": "Connect schedule conflicts to the district's completion and transfer outcomes, especially for sequenced and high-demand pathways."
+    },
+    {
+      "category": "funding_and_capacity_context",
+      "use": "If the deck includes FTES, productivity or funding trends, use them as constraints when recommending added sections or modality changes."
+    }
+  ],
+  "recommended_fields_to_extract_manually": [
+    "metric_name",
+    "college",
+    "academic_year_or_term",
+    "student_headcount",
+    "course_enrollment",
+    "FTES",
+    "student_type",
+    "modality",
+    "educational_goal",
+    "ethnicity",
+    "age_group",
+    "residency_status",
+    "award_or_transfer_outcome",
+    "trend_direction",
+    "source_slide_number"
+  ],
+  "recommended_use_in_prototype": {
+    "role": "context_and_priority_weighting",
+    "do": [
+      "Use validated trends to choose pilot populations and programs.",
+      "Use Board-level priorities to frame the dashboard and presentation.",
+      "Use longitudinal measures to validate whether recommendations support institutional goals."
+    ],
+    "do_not": [
+      "Do not use this metadata-only JSON as a numerical input to the conflict engine.",
+      "Do not assume districtwide values are identical to De Anza-only values.",
+      "Do not infer current major counts from degree awards."
+    ]
+  },
+  "follow_up_request_to_school": "Please provide the BoardStudySessionJune2026_DeAnzaBreakout presentation as a PDF or export its underlying tables to Excel/CSV, with slide definitions and reporting periods."
+}
