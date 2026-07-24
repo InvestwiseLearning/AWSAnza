@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "program_map_biology_ast_mvp",
+  "title": "De Anza College — Biology AS-T Program Map (MVP)",
+  "synthetic": true,
+  "synthetic_warning": "This program map is SYNTHETIC and was constructed for prototype testing only. Course codes, unit counts, prerequisite chains, and recommended term sequences do not represent official De Anza or FHDA requirements. This file MUST be replaced with a validated map approved by the De Anza Biology department and the Office of Instruction before any administrative or advising use.",
+  "school_validation_required": true,
+  "program": {
+    "award": "Associate in Science for Transfer",
+    "program_code": "2BIT",
+    "program_name": "Biology for Transfer",
+    "total_units_required": 60,
+    "catalog_year": "2026-27",
+    "transfer_note": "This AS-T pathway is designed for students transferring to a CSU Biology or related program under SB 1440. Confirm TAG and articulation agreements with your specific CSU campus. UC articulation is destination-specific and must be verified separately."
+  },
+  "required_core_courses": [
+    {
+      "course_code": "BIOL 6A",
+      "title": "General Biology: Cell and Molecular Biology",
+      "units": 6,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": ["CHEM 1A"],
+      "corequisite_codes": [],
+      "note": "Requires CHEM 1A or concurrent enrollment. High-demand course — seats fill quickly."
+    },
+    {
+      "course_code": "BIOL 6B",
+      "title": "General Biology: Genetics, Evolution and Ecology",
+      "units": 6,
+      "required": true,
+      "recommended_term": 2,
+      "prerequisite_codes": ["BIOL 6A"],
+      "note": "Requires BIOL 6A."
+    },
+    {
+      "course_code": "CHEM 1A",
+      "title": "General Chemistry",
+      "units": 6,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": ["MATH 114"],
+      "note": "Requires MATH 114 or placement above MATH 114. Take concurrently with or before BIOL 6A."
+    },
+    {
+      "course_code": "CHEM 1B",
+      "title": "General Chemistry II",
+      "units": 6,
+      "required": true,
+      "recommended_term": 2,
+      "prerequisite_codes": ["CHEM 1A"],
+      "note": "Requires CHEM 1A. Section schedule for CHEM 1B not included in this pilot — school must provide.",
+      "section_schedule_available": false
+    },
+    {
+      "course_code": "MATH 1A",
+      "title": "Calculus",
+      "units": 5,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": ["MATH 114"],
+      "note": "Requires MATH 114 or appropriate placement."
+    },
+    {
+      "course_code": "BIOL 40A",
+      "title": "Human Anatomy",
+      "units": 6,
+      "required": false,
+      "elective_group": "upper_division_prep",
+      "recommended_term": 3,
+      "prerequisite_codes": ["BIOL 6A"],
+      "note": "Strongly recommended for students targeting health science transfer tracks. High-demand — seats fill quickly."
+    }
+  ],
+  "general_education_units": 18,
+  "general_education_note": "Students must complete CSU-GE Breadth or IGETC. GE courses not listed here. Conflicts between GE and major courses are not modeled in this prototype.",
+  "recommended_term_sequence": [
+    {
+      "term": 1,
+      "courses": ["CHEM 1A", "MATH 1A", "BIOL 6A"],
+      "total_units": 17,
+      "note": "Heavy STEM load. BIOL 6A requires CHEM 1A; concurrent enrollment in both may be permitted — confirm with the department. MATH 1A required by most transfer programs."
+    },
+    {
+      "term": 2,
+      "courses": ["BIOL 6B", "CHEM 1B"],
+      "total_units": 12,
+      "note": "Both require completion of their Term 1 prerequisites. CHEM 1B sections not included in this pilot schedule."
+    },
+    {
+      "term": 3,
+      "courses": ["BIOL 40A"],
+      "total_units": 6,
+      "note": "Requires BIOL 6A. Add GE and elective courses to reach 15 units/term goal."
+    }
+  ],
+  "sequencing_constraints": [
+    "MATH 114 (or placement equivalent) must be completed before CHEM 1A and MATH 1A.",
+    "CHEM 1A must be completed (or be concurrent) before BIOL 6A.",
+    "CHEM 1A must be completed before CHEM 1B.",
+    "BIOL 6A must be completed before BIOL 6B and BIOL 40A.",
+    "CHEM 1B sections are NOT in the pilot schedule — treat as unresolvable until data is provided."
+  ],
+  "missing_sections_warning": "CHEM 1B is required for this pathway but has no sections in the current pilot schedule file. Any plan that requires CHEM 1B must be reported as partially unresolved."
+}

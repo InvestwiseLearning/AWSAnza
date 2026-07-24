@@ -9,6 +9,20 @@ Parameters:
   AllowedOrigin:
     Type: String
     Default: "*"
+  DataBucketName:
+    Type: String
+    Default: dxhub-camp-2026-foothill-student-scheduler
+    Description: S3 bucket containing the pilot scheduling JSON files
+  DataBucketRegion:
+    Type: String
+    Default: us-west-2
+    Description: AWS region where the S3 data bucket is located
+  DataPrefix:
+    Type: String
+    Default: khazraeej1/Data
+    Description: >
+      S3 key prefix for the pilot scheduling files (case-sensitive).
+      Files are resolved as s3://<DataBucketName>/<DataPrefix>/<filename>.
 
 Globals:
   Function:
@@ -40,13 +54,23 @@ Resources:
         Variables:
           BEDROCK_MODEL_ID: !Ref BedrockModelId
           ALLOWED_ORIGIN: !Ref AllowedOrigin
+          DATA_BUCKET_NAME: !Ref DataBucketName
+          DATA_BUCKET_REGION: !Ref DataBucketRegion
+          DATA_PREFIX: !Ref DataPrefix
       Policies:
         - Version: "2012-10-17"
           Statement:
+            # Bedrock inference
             - Effect: Allow
               Action:
                 - bedrock:InvokeModel
               Resource: "*"
+            # Read-only access to the pilot data files in S3
+            # Scoped to the exact bucket and prefix — no write permissions granted
+            - Effect: Allow
+              Action:
+                - s3:GetObject
+              Resource: !Sub "arn:aws:s3:::${DataBucketName}/${DataPrefix}/*"
       Events:
         Chat:
           Type: HttpApi

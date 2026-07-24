@@ -1,0 +1,362 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "course_prerequisites_and_approved_alternatives",
+  "title": "De Anza College — Course Prerequisites and Approved Alternatives (Pilot Programs)",
+  "synthetic": true,
+  "synthetic_warning": "This file is SYNTHETIC and was constructed for prototype testing only. Prerequisite rules, co-requisite rules, and approved alternatives do not represent official De Anza catalog or FHDA board-approved requirements. This file MUST be replaced with data extracted from the official De Anza course catalog and approved by the Office of Instruction before any advising, registration, or administrative use.",
+  "school_validation_required": true,
+  "terminology": {
+    "prerequisite": "A course that must be completed with a passing grade before enrolling in the target course.",
+    "corequisite": "A course that must be taken in the same term as the target course, or completed beforehand.",
+    "prerequisite_option": "One of several courses, any one of which satisfies the prerequisite requirement. The student must complete at least one.",
+    "approved_alternative": "A course the department has formally approved as equivalent to the standard prerequisite for the purpose of satisfying that specific requirement only. It is NOT a general course substitution.",
+    "honors_equivalent": "An honors section that covers the same content as the standard section and satisfies the same transfer articulation, but requires Honors Program eligibility. It does NOT substitute for the non-honors course for students who are not in the Honors Program.",
+    "destination_specific_articulation": "An articulation agreement that applies only to a specific transfer institution. A course may satisfy a requirement at one CSU or UC but not at others. Always verify with the target institution."
+  },
+  "rules": [
+    {
+      "course_code": "ACCT 1A",
+      "title": "Financial Accounting",
+      "prerequisites": [],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "No prerequisite. Open enrollment."
+    },
+    {
+      "course_code": "ACCT 1B",
+      "title": "Managerial Accounting",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "ACCT 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "ACCT 1A must be completed with a C or better."
+    },
+    {
+      "course_code": "ACCT 4A",
+      "title": "Intermediate Accounting I",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "ACCT 1B",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "ACCT 1B with C or better required."
+    },
+    {
+      "course_code": "ACCT 4B",
+      "title": "Intermediate Accounting II",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "ACCT 4A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "ACCT 4A with C or better required."
+    },
+    {
+      "course_code": "ACCT 54",
+      "title": "Income Tax",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "ACCT 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "ACCT 1A with C or better required. ACCT 1B is recommended but not required."
+    },
+    {
+      "course_code": "ACCT 57",
+      "title": "Auditing",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "ACCT 4A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "ACCT 4A with C or better required."
+    },
+    {
+      "course_code": "BUS 18",
+      "title": "Business Law",
+      "prerequisites": [],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "No prerequisite."
+    },
+    {
+      "course_code": "ECON 1A",
+      "title": "Macroeconomics",
+      "prerequisites": [],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "No prerequisite."
+    },
+    {
+      "course_code": "MATH 114",
+      "title": "Precalculus Algebra",
+      "prerequisites": [
+        {
+          "type": "prerequisite_option",
+          "description": "Appropriate placement via assessment, or completion of MATH 114 equivalent"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [
+        {
+          "type": "approved_alternative",
+          "course_code": "PLACEMENT",
+          "description": "Passing a De Anza math placement assessment at the MATH 114 level satisfies this prerequisite.",
+          "scope": "Prerequisite only. Not a course substitution."
+        }
+      ],
+      "notes": "Gateway math course. Required before MATH 1A and CHEM 1A."
+    },
+    {
+      "course_code": "MATH 1A",
+      "title": "Calculus",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 114",
+          "minimum_grade": "C",
+          "description": "Or appropriate placement above MATH 114"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 114 with C or better, or placement above MATH 114."
+    },
+    {
+      "course_code": "MATH 1B",
+      "title": "Calculus II",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 1A with C or better."
+    },
+    {
+      "course_code": "MATH 1C",
+      "title": "Calculus III",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 1B",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 1B with C or better."
+    },
+    {
+      "course_code": "MATH 2A",
+      "title": "Differential Equations",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 1B",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 1B with C or better. Some transfer destinations require MATH 1C as well — verify."
+    },
+    {
+      "course_code": "MATH 4A",
+      "title": "Linear Algebra",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 1A with C or better."
+    },
+    {
+      "course_code": "CIS 22A",
+      "title": "Computer Science I: Java",
+      "prerequisites": [],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "honors_equivalent": {
+        "crn": "99903",
+        "note": "CRN 99903 is an Honors section of CIS 22A. It satisfies the same transfer articulation as standard CIS 22A. It requires Honors Program eligibility. Do NOT recommend it as a substitute for non-honors students."
+      },
+      "notes": "No prerequisite for the standard section. Honors section requires Honors Program enrollment."
+    },
+    {
+      "course_code": "CIS 22B",
+      "title": "Computer Science II: Java",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "CIS 22A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "CIS 22A with C or better."
+    },
+    {
+      "course_code": "CIS 22C",
+      "title": "Data Abstraction and Structures",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "CIS 22B",
+          "minimum_grade": "C"
+        },
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "Both CIS 22B and MATH 1A required with C or better."
+    },
+    {
+      "course_code": "CIS 35A",
+      "title": "Java Programming",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "CIS 22A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "destination_specific_articulation": [
+        {
+          "note": "CIS 35A satisfies Java articulation requirements at some CSU and UC campuses but NOT all. It is not a universal substitute for CIS 22A or CIS 22B. Always verify the specific transfer institution's articulation agreement before recommending.",
+          "scope": "destination_specific"
+        }
+      ],
+      "notes": "CIS 22A required. Articulation is destination-specific — do not treat as a general substitute."
+    },
+    {
+      "course_code": "PHYS 4A",
+      "title": "General Physics: Mechanics",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 1A with C or better. Concurrent enrollment in MATH 1B is strongly recommended by the department but is not a hard co-requisite in this pilot data — confirm with department."
+    },
+    {
+      "course_code": "CHEM 1A",
+      "title": "General Chemistry",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "MATH 114",
+          "minimum_grade": "C",
+          "description": "Or appropriate placement at or above MATH 114 level"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "MATH 114 with C or better, or placement. BIOL 6A requires CHEM 1A — sequence order matters."
+    },
+    {
+      "course_code": "CHEM 1B",
+      "title": "General Chemistry II",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "CHEM 1A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "schedule_status": "not_in_pilot",
+      "notes": "CHEM 1A with C or better. CHEM 1B sections are NOT included in the pilot section schedule. Report any plan requiring CHEM 1B as partially unresolved."
+    },
+    {
+      "course_code": "BIOL 6A",
+      "title": "General Biology: Cell and Molecular Biology",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "CHEM 1A",
+          "minimum_grade": "C",
+          "description": "Or concurrent enrollment in CHEM 1A with department permission"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "CHEM 1A required or concurrent. High demand — limited seats."
+    },
+    {
+      "course_code": "BIOL 6B",
+      "title": "General Biology: Genetics, Evolution and Ecology",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "BIOL 6A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "BIOL 6A with C or better."
+    },
+    {
+      "course_code": "BIOL 40A",
+      "title": "Human Anatomy",
+      "prerequisites": [
+        {
+          "type": "prerequisite",
+          "course_code": "BIOL 6A",
+          "minimum_grade": "C"
+        }
+      ],
+      "corequisites": [],
+      "approved_alternatives": [],
+      "notes": "BIOL 6A with C or better. Very high demand — seats fill immediately. Waitlist common."
+    }
+  ],
+  "global_rules": [
+    "Never recommend a course if the student has not completed all listed prerequisites.",
+    "Never treat a destination-specific articulation as a general course substitution.",
+    "Never treat an honors equivalent as available to non-honors students.",
+    "Never recommend CHEM 1B sections — none exist in the pilot schedule.",
+    "Always report when a prerequisite or section is missing from the pilot data rather than approximating."
+  ]
+}

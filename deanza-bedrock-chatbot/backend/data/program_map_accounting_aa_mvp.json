@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "program_map_accounting_aa_mvp",
+  "title": "De Anza College — Accounting AA Program Map (MVP)",
+  "synthetic": true,
+  "synthetic_warning": "This program map is SYNTHETIC and was constructed for prototype testing only. Course codes, unit counts, prerequisite chains, and recommended term sequences do not represent official De Anza or FHDA requirements. This file MUST be replaced with a validated map approved by the De Anza Accounting department and the Office of Instruction before any administrative or advising use.",
+  "school_validation_required": true,
+  "program": {
+    "award": "Associate in Arts",
+    "program_code": "2ACG",
+    "program_name": "Accounting",
+    "total_units_required": 60,
+    "catalog_year": "2026-27",
+    "transfer_note": "This AA pathway is for students seeking employment or continuing to a four-year program. It is distinct from a Transfer (AS-T) pathway. Confirm articulation agreements with your target institution separately."
+  },
+  "required_core_courses": [
+    {
+      "course_code": "ACCT 1A",
+      "title": "Financial Accounting",
+      "units": 5,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": [],
+      "note": "First course in the sequence. Take before all other ACCT courses."
+    },
+    {
+      "course_code": "ACCT 1B",
+      "title": "Managerial Accounting",
+      "units": 5,
+      "required": true,
+      "recommended_term": 2,
+      "prerequisite_codes": ["ACCT 1A"],
+      "note": "Requires ACCT 1A."
+    },
+    {
+      "course_code": "ACCT 4A",
+      "title": "Intermediate Accounting I",
+      "units": 5,
+      "required": true,
+      "recommended_term": 3,
+      "prerequisite_codes": ["ACCT 1B"],
+      "note": "Requires ACCT 1B."
+    },
+    {
+      "course_code": "ACCT 4B",
+      "title": "Intermediate Accounting II",
+      "units": 5,
+      "required": true,
+      "recommended_term": 4,
+      "prerequisite_codes": ["ACCT 4A"],
+      "note": "Requires ACCT 4A."
+    },
+    {
+      "course_code": "ACCT 54",
+      "title": "Income Tax",
+      "units": 4,
+      "required": true,
+      "recommended_term": 3,
+      "prerequisite_codes": ["ACCT 1A"],
+      "note": "Can be taken concurrently with ACCT 4A if prerequisites are met."
+    },
+    {
+      "course_code": "ACCT 57",
+      "title": "Auditing",
+      "units": 4,
+      "required": true,
+      "recommended_term": 4,
+      "prerequisite_codes": ["ACCT 4A"],
+      "note": "Requires ACCT 4A."
+    },
+    {
+      "course_code": "BUS 18",
+      "title": "Business Law",
+      "units": 4,
+      "required": true,
+      "recommended_term": 2,
+      "prerequisite_codes": [],
+      "note": "No prerequisite. Can be taken any term."
+    },
+    {
+      "course_code": "ECON 1A",
+      "title": "Macroeconomics",
+      "units": 5,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": [],
+      "note": "No prerequisite. Recommended in first term alongside ACCT 1A."
+    }
+  ],
+  "general_education_units": 18,
+  "general_education_note": "Students must complete De Anza GE or IGETC pattern. GE courses are not listed here; they must be selected in consultation with a counselor. GE courses may create additional scheduling conflicts not modeled in this prototype.",
+  "recommended_term_sequence": [
+    {
+      "term": 1,
+      "courses": ["ACCT 1A", "ECON 1A"],
+      "total_units": 10,
+      "note": "Foundation term. Both courses have no prerequisites."
+    },
+    {
+      "term": 2,
+      "courses": ["ACCT 1B", "BUS 18"],
+      "total_units": 9,
+      "note": "ACCT 1B requires ACCT 1A from Term 1."
+    },
+    {
+      "term": 3,
+      "courses": ["ACCT 4A", "ACCT 54"],
+      "total_units": 9,
+      "note": "Both require ACCT 1A or ACCT 1B. Can be taken together if prerequisite is satisfied."
+    },
+    {
+      "term": 4,
+      "courses": ["ACCT 4B", "ACCT 57"],
+      "total_units": 9,
+      "note": "Both require ACCT 4A from Term 3."
+    }
+  ],
+  "sequencing_constraints": [
+    "ACCT 1A must be completed before ACCT 1B, ACCT 4A, and ACCT 54.",
+    "ACCT 1B must be completed before ACCT 4A.",
+    "ACCT 4A must be completed before ACCT 4B and ACCT 57.",
+    "BUS 18 and ECON 1A have no prerequisites and can float to any term."
+  ]
+}

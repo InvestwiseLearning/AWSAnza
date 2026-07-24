@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "deanza_2026_27_pilot_section_schedule",
+  "title": "De Anza College 2026–27 Pilot Section Schedule",
+  "synthetic": false,
+  "source_note": "Records sourced from De Anza schedule of classes export. CRNs 00018 and 24001 are real pilot records. Additional synthetic records have been removed. Replace with a full schedule export before production use.",
+  "term": "Fall 2026",
+  "pilot_programs": ["Accounting AA", "Biology AS-T", "Computer Science AS-T"],
+  "modality_rules": {
+    "async_online": "Asynchronous online sections have no scheduled meeting time. They never create a time conflict with any other section.",
+    "tba": "Sections with days or times marked TBA have an unknown meeting schedule. Do NOT treat TBA as conflict-free; treat it as unresolvable until the school confirms the time.",
+    "hybrid": "Hybrid sections have both an in-person meeting component and an online component. Only the in-person component generates time conflicts.",
+    "sync_online": "Synchronous online sections have a fixed meeting time and can conflict exactly like face-to-face sections."
+  },
+  "sections": [
+    {
+      "crn": "00018",
+      "section": "06Y",
+      "course_code": "ACCT 1A",
+      "title": "Financial Accounting",
+      "units": 5,
+      "modality": "hybrid",
+      "days": ["Tue", "Thu"],
+      "start_time": "12:30",
+      "end_time": "14:20",
+      "room": "TBA",
+      "instructor": "TBA",
+      "seats_total": null,
+      "seats_available": null,
+      "waitlist_available": null,
+      "term": "Fall 2026"
+    },
+    {
+      "crn": "24001",
+      "section": "03DY",
+      "course_code": "ACCT 1A",
+      "title": "Financial Accounting",
+      "units": 5,
+      "modality": "hybrid",
+      "days": ["Mon", "Wed"],
+      "start_time": "10:30",
+      "end_time": "12:20",
+      "room": "TBA",
+      "instructor": "TBA",
+      "seats_total": null,
+      "seats_available": null,
+      "waitlist_available": null,
+      "term": "Fall 2026"
+    }
+  ]
+}

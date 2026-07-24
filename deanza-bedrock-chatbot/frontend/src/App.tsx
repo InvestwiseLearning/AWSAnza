@@ -53,12 +53,17 @@ export default function App() {
     setLoading(true);
 
     try {
+      // Strip any synthetic pre-conversation messages (e.g. the welcome prompt)
+      // by finding the first real user turn and slicing from there.
+      const firstUserIndex = nextMessages.findIndex((m) => m.role === "user");
+      const apiMessages = nextMessages
+        .slice(firstUserIndex)
+        .map(({ role, content }) => ({ role, content }));
+
       const response = await fetch(API_URL, {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({
-          messages: nextMessages.map(({ role, content }) => ({ role, content })),
-        }),
+        body: JSON.stringify({ messages: apiMessages }),
       });
 
       const data = await response.json().catch(() => ({}));

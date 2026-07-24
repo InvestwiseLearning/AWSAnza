@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "program_map_computer_science_ast_mvp",
+  "title": "De Anza College — Computer Science AS-T Program Map (MVP)",
+  "synthetic": true,
+  "synthetic_warning": "This program map is SYNTHETIC and was constructed for prototype testing only. Course codes, unit counts, prerequisite chains, and recommended term sequences do not represent official De Anza or FHDA requirements. This file MUST be replaced with a validated map approved by the De Anza Computer Science department and the Office of Instruction before any administrative or advising use.",
+  "school_validation_required": true,
+  "program": {
+    "award": "Associate in Science for Transfer",
+    "program_code": "2CST",
+    "program_name": "Computer Science for Transfer",
+    "total_units_required": 60,
+    "catalog_year": "2026-27",
+    "transfer_note": "This AS-T pathway is designed for students transferring to a CSU Computer Science program under SB 1440. UC articulation is destination-specific — confirm with each UC campus separately. CIS 35A satisfies Java articulation at some but not all destinations; verify before substituting."
+  },
+  "required_core_courses": [
+    {
+      "course_code": "CIS 22A",
+      "title": "Computer Science I: Java",
+      "units": 4.5,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": [],
+      "note": "No prerequisite. Entry point for the CS sequence."
+    },
+    {
+      "course_code": "CIS 22B",
+      "title": "Computer Science II: Java",
+      "units": 4.5,
+      "required": true,
+      "recommended_term": 2,
+      "prerequisite_codes": ["CIS 22A"],
+      "note": "Requires CIS 22A."
+    },
+    {
+      "course_code": "CIS 22C",
+      "title": "Data Abstraction and Structures",
+      "units": 4.5,
+      "required": true,
+      "recommended_term": 3,
+      "prerequisite_codes": ["CIS 22B", "MATH 1A"],
+      "note": "Requires both CIS 22B and MATH 1A."
+    },
+    {
+      "course_code": "MATH 1A",
+      "title": "Calculus",
+      "units": 5,
+      "required": true,
+      "recommended_term": 1,
+      "prerequisite_codes": ["MATH 114"],
+      "note": "Requires MATH 114 or appropriate placement. Take in Term 1 alongside CIS 22A."
+    },
+    {
+      "course_code": "MATH 1B",
+      "title": "Calculus II",
+      "units": 5,
+      "required": true,
+      "recommended_term": 2,
+      "prerequisite_codes": ["MATH 1A"],
+      "note": "Requires MATH 1A."
+    },
+    {
+      "course_code": "MATH 1C",
+      "title": "Calculus III",
+      "units": 5,
+      "required": true,
+      "recommended_term": 3,
+      "prerequisite_codes": ["MATH 1B"],
+      "note": "Requires MATH 1B."
+    },
+    {
+      "course_code": "MATH 2A",
+      "title": "Differential Equations",
+      "units": 5,
+      "required": true,
+      "recommended_term": 4,
+      "prerequisite_codes": ["MATH 1B"],
+      "note": "Requires MATH 1B. Some CSU campuses require MATH 1C as a co-requisite — verify with transfer destination."
+    },
+    {
+      "course_code": "MATH 4A",
+      "title": "Linear Algebra",
+      "units": 5,
+      "required": true,
+      "recommended_term": 4,
+      "prerequisite_codes": ["MATH 1A"],
+      "note": "Requires MATH 1A. Can be taken alongside MATH 2A."
+    },
+    {
+      "course_code": "PHYS 4A",
+      "title": "General Physics: Mechanics",
+      "units": 6,
+      "required": true,
+      "recommended_term": 3,
+      "prerequisite_codes": ["MATH 1A"],
+      "note": "Requires MATH 1A. Concurrent enrollment in MATH 1B is strongly recommended.",
+      "corequisite_recommendation": "MATH 1B"
+    },
+    {
+      "course_code": "CIS 35A",
+      "title": "Java Programming",
+      "units": 4,
+      "required": false,
+      "elective_group": "programming_elective",
+      "recommended_term": 2,
+      "prerequisite_codes": ["CIS 22A"],
+      "articulation_note": "CIS 35A satisfies Java programming articulation at some CSU and UC campuses but is NOT a universal substitute for CIS 22A or CIS 22B. Do not recommend as a substitute without confirming the specific transfer destination's articulation agreement.",
+      "note": "Optional elective. Check articulation before including."
+    }
+  ],
+  "general_education_units": 18,
+  "general_education_note": "Students must complete CSU-GE Breadth or IGETC. GE courses not listed here. PHYS 4A may satisfy a GE lab science requirement at some institutions — verify before double-counting.",
+  "recommended_term_sequence": [
+    {
+      "term": 1,
+      "courses": ["CIS 22A", "MATH 1A"],
+      "total_units": 9.5,
+      "note": "Both have no hard prerequisites (assuming MATH 114 placement is met). Strong foundation term."
+    },
+    {
+      "term": 2,
+      "courses": ["CIS 22B", "MATH 1B"],
+      "total_units": 9.5,
+      "note": "CIS 22B requires CIS 22A; MATH 1B requires MATH 1A — both from Term 1."
+    },
+    {
+      "term": 3,
+      "courses": ["CIS 22C", "MATH 1C", "PHYS 4A"],
+      "total_units": 15.5,
+      "note": "Heavy term. CIS 22C requires CIS 22B and MATH 1A. PHYS 4A requires MATH 1A. Concurrent MATH 1B for PHYS recommended but MATH 1B should already be complete."
+    },
+    {
+      "term": 4,
+      "courses": ["MATH 2A", "MATH 4A"],
+      "total_units": 10,
+      "note": "Both require MATH 1A at minimum. MATH 2A requires MATH 1B. Can be taken together."
+    }
+  ],
+  "sequencing_constraints": [
+    "MATH 114 (or placement equivalent) must precede MATH 1A.",
+    "CIS 22A must precede CIS 22B and CIS 35A.",
+    "CIS 22B must precede CIS 22C.",
+    "MATH 1A must precede CIS 22C, MATH 1B, MATH 4A, and PHYS 4A.",
+    "MATH 1B must precede MATH 1C and MATH 2A.",
+    "Do not substitute CIS 35A for CIS 22A or CIS 22B without confirming destination-specific articulation."
+  ],
+  "articulation_warnings": [
+    {
+      "warning": "CIS 35A Java articulation is destination-specific. It satisfies Java requirements at some campuses and not others. Always verify before recommending.",
+      "courses_affected": ["CIS 35A", "CIS 22A", "CIS 22B"]
+    },
+    {
+      "warning": "Honors sections of CIS 22A (CRN 99903) satisfy the same transfer articulation as standard CIS 22A but require Honors Program eligibility. Do not recommend to non-honors students.",
+      "courses_affected": ["CIS 22A"]
+    }
+  ]
+}
